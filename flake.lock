@@ -49,11 +49,11 @@
         "nixpkgs-older": "nixpkgs-older_3"
       },
       "locked": {
-        "lastModified": 1796719348,
-        "narHash": "sha256-cLTvh7JLSt4jnvmd9nVI3qIaAlbj62sUipoQphOZRVA=",
+        "lastModified": 1796724276,
+        "narHash": "sha256-yL3+3z7pgbf7TtK+iYaiLpKppGX91ujEoBU1CTYMQ+A=",
         "owner": "Kiiyya",
         "repo": "lean4",
-        "rev": "3d1befa005b4094ed8eb4709ebe024cf307eebe6",
+        "rev": "983ab41ed150052ac941a802b98ffee5103085a1",
         "type": "github"
       },
       "original": {

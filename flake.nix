@@ -7,6 +7,7 @@
   # (nix/package.nix) as packages.<system>.default.
   inputs.lean-kiiya.url = "github:Kiiyya/lean4/releases/v4.30.0";
   inputs.lean-kiiya-4_34_0.url = "github:Kiiyya/lean4/releases/v4.34.0";
+  inputs.lean-kiiya-4_36_0.url = "github:Kiiyya/lean4/releases/v4.36.0";
 
   outputs =
     {
@@ -14,6 +15,7 @@
       nixpkgs,
       lean-kiiya,
       lean-kiiya-4_34_0,
+      lean-kiiya-4_36_0,
     }:
     let
       inherit (nixpkgs) lib;
@@ -50,6 +52,7 @@
             # A fork that builds its own toolchain package.
             "lean-4.30.0-kiiya" = lean-kiiya.packages.${system}.default;
             "lean-4.34.0-kiiya" = lean-kiiya-4_34_0.packages.${system}.default;
+            "lean-4.36.0-kiiya" = lean-kiiya-4_36_0.packages.${system}.default;
           };
         };
 
